@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workshops Dashboard</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="container dashboard-container">
+    <header class="topbar">
+      <div>
+        <h1 id="welcomeHeader">Welcome to Student Workshops</h1>
+        <p id="currentUserBadge" class="subtitle">Checking session...</p>
+      </div>
+      <div class="topbar-actions">
+        <button type="button" id="loadWorkshopsBtn" class="btn btn-primary">
+          Show All Workshops
+        </button>
+        <button type="button" id="adminBtn" class="btn btn-secondary">
+          Admin
+        </button>
+        <button type="button" id="logoutBtn" class="btn btn-outline">
+          Log Out
+        </button>
+      </div>
+    </header>
+
+    <section id="workshopsSection" class="workshops-grid" aria-live="polite">
+      <p class="placeholder-text">
+        Click <strong>Show All Workshops</strong> to load available and full workshops from the database.
+      </p>
+    </section>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

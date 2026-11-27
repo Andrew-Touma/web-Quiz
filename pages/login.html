@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Workshop Portal - Login &amp; Sign Up</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="container auth-container">
+    <h1>Student Workshop Portal</h1>
+    <p class="subtitle">Sign up or log in to browse workshops and reserve your seat.</p>
+
+    <form id="authForm" class="card">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="Enter your username" required />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required />
+      </div>
+
+      <div class="btn-row">
+        <button type="button" id="signupBtn" class="btn btn-secondary">Sign Up</button>
+        <button type="submit" id="loginBtn" class="btn btn-primary">Log In</button>
+      </div>
+    </form>
+
+    <p id="statusMessage" class="status-text" aria-live="polite"></p>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin - Reserved Seats Overview</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="container admin-container">
+    <header class="topbar">
+      <div>
+        <h1>Admin Reserved Seats Overview</h1>
+        <p class="subtitle">Every reserved seat across all workshops, seat counts, and students.</p>
+      </div>
+      <div class="topbar-actions">
+        <button type="button" id="refreshAdminBtn" class="btn btn-primary">Refresh</button>
+        <a href="/pages/index.html" class="btn btn-secondary">Back to Workshops</a>
+      </div>
+    </header>
+
+    <section class="card table-card">
+      <h2>Workshop Summary</h2>
+      <div class="table-responsive">
+        <table id="summaryTable">
+          <thead>
+            <tr>
+              <th>Workshop ID</th>
+              <th>Workshop Name</th>
+              <th>Room</th>
+              <th>Seats Taken</th>
+              <th>Seats Remaining</th>
+              <th>Reserved By</th>
+            </tr>
+          </thead>
+          <tbody id="summaryTableBody">
+            <tr><td colspan="6">Loading reservations...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card table-card">
+      <h2>Individual Seat Reservations</h2>
+      <div class="table-responsive">
+        <table id="reservationsTable">
+          <thead>
+            <tr>
+              <th>Reservation #</th>
+              <th>Workshop ID</th>
+              <th>Workshop Name</th>
+              <th>Room</th>
+              <th>Student (Username)</th>
+            </tr>
+          </thead>
+          <tbody id="reservationsTableBody">
+            <tr><td colspan="5">Loading individual seats...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

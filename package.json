@@ -1,0 +1,16 @@
+{
+  "name": "student-workshop-booking",
+  "version": "1.0.0",
+  "description": "Student workshop seat reservation web app using Express and SQLite (ES Modules)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev":"nodemon server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "sqlite3": "^5.1.7"
+  }
+}
